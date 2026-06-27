@@ -1,0 +1,122 @@
+﻿[
+    {
+        "id":  121,
+        "title":  "iPhone 5s",
+        "brand":  "Apple",
+        "price":  199.99,
+        "description":  "The iPhone 5s is a classic smartphone known for its compact design and advanced features during its release. While it\u0027s an older model, it still provides a reliable user experience.",
+        "image":  "iphone_5s"
+    },
+    {
+        "id":  122,
+        "title":  "iPhone 6",
+        "brand":  "Apple",
+        "price":  299.99,
+        "description":  "The iPhone 6 is a stylish and capable smartphone with a larger display and improved performance. It introduced new features and design elements, making it a popular choice in its time.",
+        "image":  "iphone_6"
+    },
+    {
+        "id":  123,
+        "title":  "iPhone 13 Pro",
+        "brand":  "Apple",
+        "price":  1099.99,
+        "description":  "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology.",
+        "image":  "iphone_13_pro"
+    },
+    {
+        "id":  124,
+        "title":  "iPhone X",
+        "brand":  "Apple",
+        "price":  899.99,
+        "description":  "The iPhone X is a flagship smartphone featuring a bezel-less OLED display, facial recognition technology (Face ID), and impressive performance. It represents a milestone in iPhone design and innovation.",
+        "image":  "iphone_x"
+    },
+    {
+        "id":  125,
+        "title":  "Oppo A57",
+        "brand":  "Oppo",
+        "price":  249.99,
+        "description":  "The Oppo A57 is a mid-range smartphone known for its sleek design and capable features. It offers a balance of performance and affordability, making it a popular choice.",
+        "image":  "oppo_a57"
+    },
+    {
+        "id":  126,
+        "title":  "Oppo F19 Pro Plus",
+        "brand":  "Oppo",
+        "price":  399.99,
+        "description":  "The Oppo F19 Pro Plus is a feature-rich smartphone with a focus on camera capabilities. It boasts advanced photography features and a powerful performance for a premium user experience.",
+        "image":  "oppo_f19_pro_plus"
+    },
+    {
+        "id":  127,
+        "title":  "Oppo K1",
+        "brand":  "Oppo",
+        "price":  299.99,
+        "description":  "The Oppo K1 series offers a range of smartphones with various features and specifications. Known for their stylish design and reliable performance, the Oppo K1 series caters to diverse user preferences.",
+        "image":  "oppo_k1"
+    },
+    {
+        "id":  128,
+        "title":  "Realme C35",
+        "brand":  "Realme",
+        "price":  149.99,
+        "description":  "The Realme C35 is a budget-friendly smartphone with a focus on providing essential features for everyday use. It offers a reliable performance and user-friendly experience.",
+        "image":  "realme_c35"
+    },
+    {
+        "id":  129,
+        "title":  "Realme X",
+        "brand":  "Realme",
+        "price":  299.99,
+        "description":  "The Realme X is a mid-range smartphone known for its sleek design and impressive display. It offers a good balance of performance and camera capabilities for users seeking a quality device.",
+        "image":  "realme_x"
+    },
+    {
+        "id":  130,
+        "title":  "Realme XT",
+        "brand":  "Realme",
+        "price":  349.99,
+        "description":  "The Realme XT is a feature-rich smartphone with a focus on camera technology. It comes equipped with advanced camera sensors, delivering high-quality photos and videos for photography enthusiasts.",
+        "image":  "realme_xt"
+    },
+    {
+        "id":  131,
+        "title":  "Samsung Galaxy S7",
+        "brand":  "Samsung",
+        "price":  299.99,
+        "description":  "The Samsung Galaxy S7 is a flagship smartphone known for its sleek design and advanced features. It features a high-resolution display, powerful camera, and robust performance.",
+        "image":  "samsung_galaxy_s7"
+    },
+    {
+        "id":  132,
+        "title":  "Samsung Galaxy S8",
+        "brand":  "Samsung",
+        "price":  499.99,
+        "description":  "The Samsung Galaxy S8 is a premium smartphone with an Infinity Display, offering a stunning visual experience. It boasts advanced camera capabilities and cutting-edge technology.",
+        "image":  "samsung_galaxy_s8"
+    },
+    {
+        "id":  133,
+        "title":  "Samsung Galaxy S10",
+        "brand":  "Samsung",
+        "price":  699.99,
+        "description":  "The Samsung Galaxy S10 is a flagship device featuring a dynamic AMOLED display, versatile camera system, and powerful performance. It represents innovation and excellence in smartphone technology.",
+        "image":  "samsung_galaxy_s10"
+    },
+    {
+        "id":  134,
+        "title":  "Vivo S1",
+        "brand":  "Vivo",
+        "price":  249.99,
+        "description":  "The Vivo S1 is a stylish and mid-range smartphone offering a blend of design and performance. It features a vibrant display, capable camera system, and reliable functionality.",
+        "image":  "vivo_s1"
+    },
+    {
+        "id":  135,
+        "title":  "Vivo V9",
+        "brand":  "Vivo",
+        "price":  299.99,
+        "description":  "The Vivo V9 is a smartphone known for its sleek design and emphasis on capturing high-quality selfies. It features a notch display, dual-camera setup, and a modern design.",
+        "image":  "vivo_v9"
+    }
+]

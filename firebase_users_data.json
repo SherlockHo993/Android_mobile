@@ -1,0 +1,25 @@
+{
+  "users": {
+    "user_01": {
+      "fullName": "Nguyễn Văn A",
+      "email": "nguyenvana@gmail.com",
+      "phone": "0987654321",
+      "username": "nguyenvana",
+      "password": "password123"
+    },
+    "user_02": {
+      "fullName": "Trần Thị B",
+      "email": "tranthib@gmail.com",
+      "phone": "0912345678",
+      "username": "tranthib",
+      "password": "password456"
+    },
+    "user_03": {
+      "fullName": "Electro Admin",
+      "email": "admin@electro.com",
+      "phone": "0909090909",
+      "username": "admin",
+      "password": "adminpassword"
+    }
+  }
+}

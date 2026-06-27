@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg_light">#F5F7FB</color>
+    
+    <!-- Premium Tech Palette -->
+    <color name="primary_blue">#2563EB</color>
+    <color name="primary_purple">#7C3AED</color>
+    <color name="accent_gold">#FF9F1C</color>
+    <color name="accent_gold_dark">#E07A00</color>
+    
+    <!-- Neutral Colors -->
+    <color name="text_dark">#1E293B</color>
+    <color name="text_muted">#64748B</color>
+    <color name="border_color">#E2E8F0</color>
+    <color name="border_focus">#7C3AED</color>
+    
+    <!-- Validation feedback colors -->
+    <color name="error_red">#EF4444</color>
+    <color name="success_green">#10B981</color>
+    
+    <!-- Translucent Overlay -->
+    <color name="white_overlay">#33FFFFFF</color>
+    <color name="card_bg">#FFFFFF</color>
+</resources>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/input_field_background"
+    android:backgroundTint="@color/card_bg"
+    android:paddingBottom="24dp">
+
+    <!-- Bottom Sheet Drag Handle -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="20dp"
+        android:background="#D1D5DB" />
+
+    <!-- Facebook Logo -->
+    <ImageView
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_gravity="center_horizontal"
+        android:src="@drawable/ic_facebook" />
+
+    <!-- Title & Description -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:text="Đăng nhập bằng Facebook"
+        android:textColor="@color/text_dark"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        android:gravity="center"
+        android:text="ElectroMarket sẽ nhận được quyền truy cập vào thông tin công khai của bạn bao gồm: Tên hiển thị và ảnh đại diện."
+        android:textColor="@color/text_muted"
+        android:textSize="13sp"
+        android:lineSpacingMultiplier="1.2" />
+
+    <!-- Continue Button -->
+    <Button
+        android:id="@+id/btn_facebook_continue"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:background="@drawable/button_gradient"
+        android:backgroundTint="#1877F2"
+        android:text="Tiếp tục dưới tên Nguyễn Văn A"
+        android:textColor="@color/white"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        style="?android:attr/borderlessButtonStyle" />
+
+    <!-- Cancel Button -->
+    <Button
+        android:id="@+id/btn_facebook_cancel"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:background="@drawable/input_field_background"
+        android:text="Hủy bỏ"
+        android:textColor="@color/text_dark"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        style="?android:attr/borderlessButtonStyle" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:text="Ứng dụng này không có quyền đăng lên dòng thời gian của bạn."
+        android:textColor="@color/text_muted"
+        android:textSize="11sp" />
+
+</LinearLayout>

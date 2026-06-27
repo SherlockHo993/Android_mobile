@@ -1,0 +1,62 @@
+﻿{
+    "cat_01":  {
+                   "icon":  "ic_category_phone",
+                   "name":  "Điện thoại",
+                   "order":  1
+               },
+    "cat_02":  {
+                   "icon":  "ic_category_laptop",
+                   "name":  "Laptop",
+                   "order":  2
+               },
+    "cat_03":  {
+                   "icon":  "ic_category_tv",
+                   "name":  "Tivi, Âm thanh",
+                   "order":  3
+               },
+    "cat_04":  {
+                   "icon":  "ic_category_headphone",
+                   "name":  "Tai nghe",
+                   "order":  4
+               },
+    "cat_05":  {
+                   "icon":  "ic_category_watch",
+                   "name":  "Đồng hồ thông minh",
+                   "order":  5
+               },
+    "cat_06":  {
+                   "icon":  "ic_category_board",
+                   "name":  "Linh kiện máy tính",
+                   "order":  6
+               },
+    "cat_07":  {
+                   "icon":  "ic_category_tablet",
+                   "name":  "Máy tính bảng",
+                   "order":  7
+               },
+    "cat_08":  {
+                   "icon":  "ic_category_pc",
+                   "name":  "Máy tính để bàn",
+                   "order":  8
+               },
+    "cat_09":  {
+                   "icon":  "ic_category_speaker",
+                   "name":  "Loa",
+                   "order":  9
+               },
+    "cat_10":  {
+                   "icon":  "ic_category_camera",
+                   "name":  "Máy ảnh, Máy quay",
+                   "order":  10
+               },
+    "cat_11":  {
+                   "icon":  "ic_category_screen",
+                   "name":  "Phụ kiện, màn hình",
+                   "order":  11
+               },
+    "cat_12":  {
+                   "icon":  "ic_category_all",
+                   "name":  "Tất cả Đồ điện tử",
+                   "order":  12
+               }
+}
